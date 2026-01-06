@@ -40,13 +40,4 @@ Team-Sync is a collaborative Kanban-style task management application built with
 * Nodemailer (Email Service)
 * BcryptJS (Password Hashing)
 
----
-
-## ⚙️ Installation & Setup
-
-Follow these steps to run the project locally.
-
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/SuyashShinde10/team-sync.git](https://github.com/SuyashShinde10/team-sync.git)
-cd team-sync
+ 
