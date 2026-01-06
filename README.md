@@ -1,4 +1,4 @@
-# Team-Sync 🚀
+ 
 > A Modern, Multi-Tenant SaaS Task Management Platform.
 
 ![Project Status](https://img.shields.io/badge/status-complete-success)
